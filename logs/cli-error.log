@@ -1,0 +1,568 @@
+2026-04-02 01:35:38 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:39
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 01:35:39 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:53
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-02 01:35:39 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:67
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-02 01:35:39 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:82
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/../Layout/ajax
+2026-04-02 01:35:39 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:162
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:417
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:94
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 01:35:39 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:162
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:417
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:108
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:39
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:53
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:67
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:82
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/../Layout/ajax
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:162
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:417
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:94
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 01:36:25 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:162
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:417
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:108
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home
+2026-04-02 02:30:27 error: [Cake\Error\FatalErrorException] Fatal Error: Uncaught Cake\Routing\Exception\MissingRouteException: A route matching `array (
+  'controller' => 'Users',
+  'action' => 'login',
+  'plugin' => NULL,
+  '_ext' => NULL,
+)` could not be found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteCollection.php:317
+Stack trace:
+#0 /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Router.php(453): Cake\Routing\RouteCollection->match()
+#1 Command line code(8): Cake\Routing\Router::url()
+#2 {main}
+  thrown in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteCollection.php on line 317
+Stack Trace:
+- CORE/src/Error/ExceptionTrap.php:279
+- [internal]:??
+- [main]:
+
+2026-04-04 14:16:23 error: [Cake\Http\Exception\NotFoundException] Not Found in /home/live/cakephp/entregablefinal/app-ef/src/Controller/PagesController.php on line 82
+Stack Trace:
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:159
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:53
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-04 14:16:23 error: [Cake\View\Exception\MissingTemplateException] Template file `Pages/not_existing.php` could not be found.
+
+The following paths were searched:
+
+- `/home/live/cakephp/entregablefinal/app-ef/templates/Pages/not_existing.php`
+- `/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/templates/Pages/not_existing.php`
+ in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/View/View.php on line 1390
+Exception Attributes: array (
+  'file' => 'Pages/not_existing.php',
+  'paths' => 
+  array (
+    0 => '/home/live/cakephp/entregablefinal/app-ef/templates/',
+    1 => '/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/templates/',
+  ),
+)
+Stack Trace:
+- CORE/src/View/View.php:796
+- CORE/src/Controller/Controller.php:710
+- APP/Controller/PagesController.php:77
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:159
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:67
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/not_existing
+2026-04-04 14:16:24 error: [Cake\Http\Exception\ForbiddenException] Forbidden in /home/live/cakephp/entregablefinal/app-ef/src/Controller/PagesController.php on line 64
+Stack Trace:
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:159
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:401
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:82
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/../Layout/ajax
+2026-04-04 14:16:24 error: [Cake\Http\Exception\InvalidCsrfTokenException] Missing or incorrect CSRF cookie type. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php on line 354
+Stack Trace:
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:165
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:162
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- CORE/src/TestSuite/MiddlewareDispatcher.php:154
+- CORE/src/TestSuite/IntegrationTestTrait.php:515
+- CORE/src/TestSuite/IntegrationTestTrait.php:417
+- ROOT/tests/TestCase/Controller/PagesControllerTest.php:94
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:1332
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:519
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestRunner/TestRunner.php:99
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestCase.php:359
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/Framework/TestSuite.php:374
+- ROOT/vendor/phpunit/phpunit/src/TextUI/TestRunner.php:64
+- ROOT/vendor/phpunit/phpunit/src/TextUI/Application.php:229
+- ROOT/vendor/phpunit/phpunit/phpunit:104
+- ROOT/vendor/bin/phpunit:122
+- [main]:
+
+Request URL: /pages/home

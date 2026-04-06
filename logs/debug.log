@@ -1,0 +1,310 @@
+2026-04-04 14:19:37 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/
+Client IP: 127.0.0.1
+2026-04-04 14:24:18 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Client IP: 127.0.0.1
+2026-04-04 14:24:30 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/tasks
+Client IP: 127.0.0.1
+2026-04-04 14:25:44 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/
+Client IP: 127.0.0.1
+2026-04-04 14:33:37 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/
+Client IP: 127.0.0.1
+2026-04-04 14:35:22 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Client IP: 127.0.0.1
+2026-04-04 14:35:42 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/tasks
+Client IP: 127.0.0.1
+2026-04-04 14:36:02 debug: Since 5.3.0: Calling behavior methods on the table instance is deprecated.  Use `$table->getBehavior('YourBehavior')->setLocale()` instead.
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line: 2842
+You can disable all deprecation warnings by setting `Error.errorLevel` to `E_ALL & ~E_USER_DEPRECATED`. Adding `vendor/cakephp/cakephp/src/ORM/Table.php` to `Error.ignoredDeprecationPaths` in your `config/app.php` config will mute deprecations from that file only. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 377
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 377
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/BehaviorRegistry.php, line 302
+Cake\ORM\BehaviorRegistry->call() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->__call() /home/live/cakephp/entregablefinal/app-ef/src/Controller/TasksController.php, line 24
+App\Controller\TasksController->beforeFilter() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 332
+Cake\Event\EventManager->_callListener() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventManager.php, line 316
+Cake\Event\EventManager->dispatch() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Event/EventDispatcherTrait.php, line 92
+Cake\Controller\Controller->dispatchEvent() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php, line 602
+Cake\Controller\Controller->startupProcess() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 156
+Cake\Controller\ControllerFactory->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 141
+Cake\Controller\ControllerFactory->invoke() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 362
+Cake\Http\BaseApplication->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 169
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php, line 106
+Authentication\Middleware\AuthenticationMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 118
+Cake\Routing\Middleware\RoutingMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 71
+Cake\Routing\Middleware\AssetMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 115
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/users/profile
+Client IP: 127.0.0.1

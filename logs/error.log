@@ -1,0 +1,635 @@
+2026-03-31 14:20:16 warning: Exception loading routes when rendering an error page: 
+ TypeError - Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 315
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 315
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 228
+Cake\Error\Middleware\ErrorHandlerMiddleware->loadRoutes() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 132
+Cake\Error\Middleware\ErrorHandlerMiddleware->handleException() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 119
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /users
+Referer URL: http://192.168.56.250:8765/users/add
+Client IP: 192.168.56.250
+2026-03-31 14:20:16 error: [TypeError] Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteBuilder.php on line 831
+Stack Trace:
+- ROOT/config/routes.php:59
+- CORE/src/Routing/RouteBuilder.php:980
+- ROOT/config/routes.php:52
+- CORE/src/Http/BaseApplication.php:219
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:72
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:90
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /users
+Referer URL: http://192.168.56.250:8765/users/add
+Client IP: 192.168.56.250
+2026-03-31 14:20:17 warning: Exception loading routes when rendering an error page: 
+ TypeError - Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 315
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 315
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 228
+Cake\Error\Middleware\ErrorHandlerMiddleware->loadRoutes() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 132
+Cake\Error\Middleware\ErrorHandlerMiddleware->handleException() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 119
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /debug-kit/toolbar/466bdffa-68cd-4612-9bfd-61af7fc12631
+Referer URL: http://192.168.56.250:8765/users
+Client IP: 192.168.56.250
+2026-03-31 14:20:17 error: [TypeError] Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteBuilder.php on line 831
+Stack Trace:
+- ROOT/config/routes.php:59
+- CORE/src/Routing/RouteBuilder.php:980
+- ROOT/config/routes.php:52
+- CORE/src/Http/BaseApplication.php:219
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:72
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:90
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/466bdffa-68cd-4612-9bfd-61af7fc12631
+Referer URL: http://192.168.56.250:8765/users
+Client IP: 192.168.56.250
+2026-03-31 14:20:22 warning: Exception loading routes when rendering an error page: 
+ TypeError - Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 315
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 315
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 228
+Cake\Error\Middleware\ErrorHandlerMiddleware->loadRoutes() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 132
+Cake\Error\Middleware\ErrorHandlerMiddleware->handleException() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 119
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /
+Client IP: 192.168.56.250
+2026-03-31 14:20:22 error: [TypeError] Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteBuilder.php on line 831
+Stack Trace:
+- ROOT/config/routes.php:59
+- CORE/src/Routing/RouteBuilder.php:980
+- ROOT/config/routes.php:52
+- CORE/src/Http/BaseApplication.php:219
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:72
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:90
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+Client IP: 192.168.56.250
+2026-03-31 14:20:23 warning: Exception loading routes when rendering an error page: 
+ TypeError - Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php on line 315
+Trace:
+Cake\Error\ErrorTrap->handleError() [internal], line ??
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Core/functions.php, line 315
+/home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 228
+Cake\Error\Middleware\ErrorHandlerMiddleware->loadRoutes() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 132
+Cake\Error\Middleware\ErrorHandlerMiddleware->handleException() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 119
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Runner.php, line 60
+Cake\Http\Runner->run() /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Http/Server.php, line 98
+Cake\Http\Server->run() /home/live/cakephp/entregablefinal/app-ef/webroot/index.php, line 37
+[main]
+
+Request URL: /debug-kit/toolbar/c95bc4f0-408c-4b0f-bcf5-353f7cc831a6
+Referer URL: http://192.168.56.250:8765/
+Client IP: 192.168.56.250
+2026-03-31 14:20:23 error: [TypeError] Cake\Routing\RouteBuilder::redirect(): Argument #3 ($options) must be of type array, int given, called in /home/live/cakephp/entregablefinal/app-ef/config/routes.php on line 59 in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Routing/RouteBuilder.php on line 831
+Stack Trace:
+- ROOT/config/routes.php:59
+- CORE/src/Routing/RouteBuilder.php:980
+- ROOT/config/routes.php:52
+- CORE/src/Http/BaseApplication.php:219
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:72
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:90
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/c95bc4f0-408c-4b0f-bcf5-353f7cc831a6
+Referer URL: http://192.168.56.250:8765/
+Client IP: 192.168.56.250
+2026-03-31 14:21:47 error: [Cake\Controller\Exception\MissingActionException] Action `UsersController::display()` could not be found, or is not accessible. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php on line 483
+Exception Attributes: array (
+  'controller' => 'UsersController',
+  'action' => 'display',
+  'prefix' => NULL,
+  'plugin' => NULL,
+)
+Stack Trace:
+- CORE/src/Controller/ControllerFactory.php:161
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:169
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+Client IP: 192.168.56.250
+2026-03-31 14:23:44 error: [Cake\Controller\Exception\MissingActionException] Action `UsersController::display()` could not be found, or is not accessible. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Controller/Controller.php on line 483
+Exception Attributes: array (
+  'controller' => 'UsersController',
+  'action' => 'display',
+  'prefix' => NULL,
+  'plugin' => NULL,
+)
+Stack Trace:
+- CORE/src/Controller/ControllerFactory.php:161
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:169
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+Client IP: 192.168.56.250
+2026-04-02 01:48:24 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+2026-04-02 01:48:27 error: [Error] Undefined constant Authentication\Identifier\AbstractIdentifier::CREDENTIAL_USERNAME in /home/live/cakephp/entregablefinal/app-ef/src/Application.php on line 106
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/30306364-281c-4476-8845-bb33db4b9740
+Referer URL: http://localhost:8765/
+2026-04-02 02:17:03 error: [RuntimeException] Identifier configuration must specify a class name. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Identifier/IdentifierFactory.php on line 53
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Authenticator/AuthenticatorCollection.php:43
+- CORE/src/Core/ObjectRegistry.php:112
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:149
+- APP/Application.php:110
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+2026-04-02 02:17:08 error: [RuntimeException] Identifier configuration must specify a class name. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Identifier/IdentifierFactory.php on line 53
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Authenticator/AuthenticatorCollection.php:43
+- CORE/src/Core/ObjectRegistry.php:112
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:149
+- APP/Application.php:110
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/82df2ae8-6f4b-4c25-8958-66a4b0ea29e6
+Referer URL: http://localhost:8765/
+2026-04-02 02:17:14 error: [RuntimeException] Identifier configuration must specify a class name. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Identifier/IdentifierFactory.php on line 53
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Authenticator/AuthenticatorCollection.php:43
+- CORE/src/Core/ObjectRegistry.php:112
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:149
+- APP/Application.php:110
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+2026-04-02 02:17:15 error: [RuntimeException] Identifier configuration must specify a class name. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/Identifier/IdentifierFactory.php on line 53
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/Authenticator/AuthenticatorCollection.php:43
+- CORE/src/Core/ObjectRegistry.php:112
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:149
+- APP/Application.php:110
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:136
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:77
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/383238fe-0bff-43e9-a144-3ddf8365eefa
+Referer URL: http://localhost:8765/
+2026-04-02 02:31:25 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+Referer URL: http://localhost:8765/users/add
+2026-04-02 02:31:27 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/c3d79a6b-6043-4564-a6c9-c24c03a7aeec
+Referer URL: http://localhost:8765/
+2026-04-02 02:31:31 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+Referer URL: http://localhost:8765/users/add
+2026-04-02 02:31:33 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/6e7da30e-2bf5-480b-bb21-96d33bc03f27
+Referer URL: http://localhost:8765/
+2026-04-02 02:31:52 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /
+2026-04-02 02:31:58 error: [RuntimeException] URL checker class `Authentication.MultiUrlChecker` was not found. in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php on line 70
+Stack Trace:
+- ROOT/vendor/cakephp/authentication/src/UrlChecker/UrlCheckerTrait.php:41
+- ROOT/vendor/cakephp/authentication/src/Authenticator/FormAuthenticator.php:153
+- ROOT/vendor/cakephp/authentication/src/AuthenticationService.php:165
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:87
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /debug-kit/toolbar/504e74d9-5adb-4fdb-aa6c-eeea074c1619
+Referer URL: http://localhost:8765/
+2026-04-04 14:19:37 error: [Cake\Database\Exception\DatabaseException] Could not describe columns on `tasks` in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Database/Schema/MysqlSchemaDialect.php on line 127
+Stack Trace:
+- CORE/src/Database/Schema/SchemaDialect.php:434
+- CORE/src/Database/Schema/Collection.php:87
+- CORE/src/Database/Schema/CachedCollection.php:107
+- CORE/src/ORM/Table.php:524
+- CORE/src/ORM/Query/CommonQueryTrait.php:48
+- CORE/src/ORM/Query/SelectQuery.php:209
+- CORE/src/ORM/Query/QueryFactory.php:34
+- CORE/src/ORM/Table.php:1747
+- CORE/src/ORM/Table.php:1277
+- APP/Controller/TasksController.php:37
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:169
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Caused by: [Cake\Database\Exception\QueryException] [default] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'db_ef.tasks' doesn't exist
+Query: SHOW FULL COLUMNS FROM `tasks` in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Database/Driver.php on line 390
+Stack Trace:
+- CORE/src/Database/Driver.php:366
+- CORE/src/Database/Driver.php:303
+- CORE/src/Database/Schema/MysqlSchemaDialect.php:125
+- CORE/src/Database/Schema/SchemaDialect.php:434
+- CORE/src/Database/Schema/Collection.php:87
+- CORE/src/Database/Schema/CachedCollection.php:107
+- CORE/src/ORM/Table.php:524
+- CORE/src/ORM/Query/CommonQueryTrait.php:48
+- CORE/src/ORM/Query/SelectQuery.php:209
+- CORE/src/ORM/Query/QueryFactory.php:34
+- CORE/src/ORM/Table.php:1747
+- CORE/src/ORM/Table.php:1277
+- APP/Controller/TasksController.php:37
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:169
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Caused by: [PDOException] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'db_ef.tasks' doesn't exist in /home/live/cakephp/entregablefinal/app-ef/vendor/cakephp/cakephp/src/Database/Statement/Statement.php on line 144
+Stack Trace:
+- CORE/src/Database/Statement/Statement.php:144
+- CORE/src/Database/Driver.php:348
+- CORE/src/Database/Driver.php:303
+- CORE/src/Database/Schema/MysqlSchemaDialect.php:125
+- CORE/src/Database/Schema/SchemaDialect.php:434
+- CORE/src/Database/Schema/Collection.php:87
+- CORE/src/Database/Schema/CachedCollection.php:107
+- CORE/src/ORM/Table.php:524
+- CORE/src/ORM/Query/CommonQueryTrait.php:48
+- CORE/src/ORM/Query/SelectQuery.php:209
+- CORE/src/ORM/Query/QueryFactory.php:34
+- CORE/src/ORM/Table.php:1747
+- CORE/src/ORM/Table.php:1277
+- APP/Controller/TasksController.php:37
+- CORE/src/Controller/Controller.php:503
+- CORE/src/Controller/ControllerFactory.php:166
+- CORE/src/Controller/ControllerFactory.php:141
+- CORE/src/Http/BaseApplication.php:362
+- CORE/src/Http/Runner.php:86
+- CORE/src/Http/Middleware/CsrfProtectionMiddleware.php:169
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/authentication/src/Middleware/AuthenticationMiddleware.php:106
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Middleware/BodyParserMiddleware.php:157
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/RoutingMiddleware.php:118
+- CORE/src/Http/Runner.php:82
+- CORE/src/Routing/Middleware/AssetMiddleware.php:71
+- CORE/src/Http/Runner.php:82
+- CORE/src/Error/Middleware/ErrorHandlerMiddleware.php:115
+- CORE/src/Http/Runner.php:82
+- ROOT/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- CORE/src/Http/Runner.php:82
+- CORE/src/Http/Runner.php:60
+- CORE/src/Http/Server.php:98
+- ROOT/webroot/index.php:37
+- [main]:
+
+Request URL: /tasks
+Referer URL: http://127.0.0.1:8765/
+Client IP: 127.0.0.1
